@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|c:\\users\\351353\\source\\repos\\customerrorpagesdemo\\customerrorpagesdemo\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|solutionrelative:customerrorpagesdemo\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|c:\\users\\351353\\source\\repos\\customerrorpagesdemo\\customerrorpagesdemo\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|solutionrelative:customerrorpagesdemo\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|c:\\users\\351353\\source\\repos\\customerrorpagesdemo\\customerrorpagesdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|solutionrelative:customerrorpagesdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|c:\\users\\351353\\source\\repos\\customerrorpagesdemo\\customerrorpagesdemo\\views\\error\\generalerror.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|solutionrelative:customerrorpagesdemo\\views\\error\\generalerror.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|c:\\users\\351353\\source\\repos\\customerrorpagesdemo\\customerrorpagesdemo\\views\\error\\error500.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|solutionrelative:customerrorpagesdemo\\views\\error\\error500.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|c:\\users\\351353\\source\\repos\\customerrorpagesdemo\\customerrorpagesdemo\\views\\error\\error404.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|solutionrelative:customerrorpagesdemo\\views\\error\\error404.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|c:\\users\\351353\\source\\repos\\customerrorpagesdemo\\customerrorpagesdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|solutionrelative:customerrorpagesdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|c:\\users\\351353\\source\\repos\\customerrorpagesdemo\\customerrorpagesdemo\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91BF5A2C-AB37-40DE-9E7B-DFC1DDAAD4BD}|CustomErrorPagesDemo\\CustomErrorPagesDemo.csproj|solutionrelative:customerrorpagesdemo\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CustomErrorPagesDemo\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CustomErrorPagesDemo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:54:50.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "CustomErrorPagesDemo\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "CustomErrorPagesDemo\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:16:27.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Program.cs",
+              "RelativeDocumentMoniker": "CustomErrorPagesDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Program.cs",
+              "RelativeToolTip": "CustomErrorPagesDemo\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:08:34.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GeneralError.cshtml",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Views\\Error\\GeneralError.cshtml",
+              "RelativeDocumentMoniker": "CustomErrorPagesDemo\\Views\\Error\\GeneralError.cshtml",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Views\\Error\\GeneralError.cshtml",
+              "RelativeToolTip": "CustomErrorPagesDemo\\Views\\Error\\GeneralError.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T08:03:49.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Error500.cshtml",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Views\\Error\\Error500.cshtml",
+              "RelativeDocumentMoniker": "CustomErrorPagesDemo\\Views\\Error\\Error500.cshtml",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Views\\Error\\Error500.cshtml",
+              "RelativeToolTip": "CustomErrorPagesDemo\\Views\\Error\\Error500.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T08:02:23.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Error404.cshtml",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Views\\Error\\Error404.cshtml",
+              "RelativeDocumentMoniker": "CustomErrorPagesDemo\\Views\\Error\\Error404.cshtml",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Views\\Error\\Error404.cshtml",
+              "RelativeToolTip": "CustomErrorPagesDemo\\Views\\Error\\Error404.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-16T08:00:16.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ErrorController.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Controllers\\ErrorController.cs",
+              "RelativeDocumentMoniker": "CustomErrorPagesDemo\\Controllers\\ErrorController.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Controllers\\ErrorController.cs",
+              "RelativeToolTip": "CustomErrorPagesDemo\\Controllers\\ErrorController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:34:41.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "CustomErrorPagesDemo\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\351353\\source\\repos\\CustomErrorPagesDemo\\CustomErrorPagesDemo\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "CustomErrorPagesDemo\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:32:46.091Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

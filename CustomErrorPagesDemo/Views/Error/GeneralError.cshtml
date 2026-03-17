@@ -1,0 +1,30 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model CustomErrorPagesDemo.Models.ErrorViewModel
+@{
+    ViewData["Title"] = "Error " + Model.StatusCode;
+    Layout = "_Layout";
+}
+<div class="error-container text-center py-5">
+    <div class="error-code display-1 fw-bold text-secondary">@Model.StatusCode</div>
+    <h1 class="error-title mb-3">@Model.Title</h1>
+
+    <p class="error-message lead text-muted mb-4">
+        @Model.Message
+    </p>
+
+    <a href="@Url.Action("Index", "Home")"
+       class="btn btn-primary btn-lg px-4">
+       Return to Home Page
+    </a>
+
+    @if (Model.ShowRequestId)
+    {
+        <p class="mt-4 text-muted small">
+            Request ID: <code>@Model.RequestId</code>
+        </p>
+    }
+</div>
